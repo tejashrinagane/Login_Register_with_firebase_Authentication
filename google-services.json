@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "35943632024",
+    "project_id": "smart-food-spoilage-detector",
+    "storage_bucket": "smart-food-spoilage-detector.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:35943632024:android:94925bc9882e51d13a94ed",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "35943632024-ukuka6ds3p0p8iknr79crs8dgi8r4qqg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.myapplication",
+            "certificate_hash": "9466af64959fc8c640c6930e68b209141183c527"
+          }
+        },
+        {
+          "client_id": "35943632024-2rjaq83omj0icma5jrth9m3vbhsh4q0c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQlsIRA0SnnjRfBctVYyFbKoQhh1TeZRo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "35943632024-2rjaq83omj0icma5jrth9m3vbhsh4q0c.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
